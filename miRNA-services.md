@@ -1,0 +1,2 @@
+Creative Biogene offers a comprehensive suite of [miRNA services](https://www.creative-biogene.com/services/miRNA-Service.html) designed to accelerate your research and contribute to groundbreaking discoveries. With our advanced technologies, cutting-edge equipment, and highly experienced experts, we provide tailored miRNA services that meet your needs in miRNA profiling, screening, synthesis, and functional studies. Our services aim to support researchers in understanding the role of miRNAs in cellular processes and disease mechanisms.
+
